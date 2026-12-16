@@ -9,7 +9,8 @@
     <a href="https://amanprasadoo7.github.io/"><img src="https://img.shields.io/badge/Portfolio-amanprasadoo7.github.io-22d3ee?style=flat-square&labelColor=09090b" alt="Portfolio" /></a>
     <a href="https://amanprasadoo7.github.io/Aman_Prasad_Resume_16Dec26.pdf"><img src="https://img.shields.io/badge/Resume-PDF-06b6d4?style=flat-square&labelColor=09090b" alt="Resume" /></a>
     <a href="https://www.linkedin.com/in/amanprasad"><img src="https://img.shields.io/badge/LinkedIn-amanprasad-0a66c2?style=flat-square&labelColor=09090b" alt="LinkedIn" /></a>
-    <a href="https://taura.fyi/"><img src="https://img.shields.io/badge/Venture-taura.fyi-10b981?style=flat-square&labelColor=09090b" alt="TradeAura" /></a>
+    <a href="https://tradeaurainstitute.com/"><img src="https://img.shields.io/badge/Institute-tradeaurainstitute.com-10b981?style=flat-square&labelColor=09090b" alt="TradeAura Institute" /></a>
+    <a href="https://taura.fyi/"><img src="https://img.shields.io/badge/AI_Platform-taura.fyi-14b8a6?style=flat-square&labelColor=09090b" alt="TAURA" /></a>
     <a href="https://pypi.org/project/aman-llm/"><img src="https://img.shields.io/badge/PyPI-aman--llm-f59e0b?style=flat-square&labelColor=09090b" alt="PyPI aman-llm" /></a>
     <a href="mailto:amanprasad5455@gmail.com"><img src="https://img.shields.io/badge/Email-amanprasad5455%40gmail.com-71717a?style=flat-square&labelColor=09090b" alt="Email" /></a>
   </p>
@@ -21,7 +22,7 @@
 
 I'm **Aman Prasad**, a **Forward-Deployed Backend & AI Solutions Engineer** with **5+ years** of experience turning ambiguous customer, operational, and regulatory requirements into production software—owning everything from discovery and relational/vector data modeling to multi-system integrations and AI guardrails.
 
-Currently **Co-Founder & Founding Engineer at [TradeAura](https://tradeaurainstitute.com/)** (`taura.fyi`), leading a 4-developer team across AI tutoring, quant practice labs, a 37-table CRM, client-side WebGPU edge OCR, and autonomous multi-agent growth pipelines. Previously **Senior Software Engineer (Python)** at Augurs Technologies and **Software Engineer** at Kellton Tech.
+Currently **Co-Founder & Founding Engineer** across two ventures—**[TradeAura Institute](https://tradeaurainstitute.com/)** and **[TAURA (`taura.fyi`)](https://taura.fyi/)**—leading a 4-developer team across AI tutoring, quant practice labs, a 37-table CRM, client-side WebGPU edge OCR, and autonomous multi-agent growth pipelines. Previously **Senior Software Engineer (Python)** at Augurs Technologies and **Software Engineer** at Kellton Tech.
 
 | `5+ Years` | `38K+ Chunks` | `6 Agents` | `37-Table CRM` | `Zero-Server` |
 | :---: | :---: | :---: | :---: | :---: |
@@ -29,11 +30,19 @@ Currently **Co-Founder & Founding Engineer at [TradeAura](https://tradeaurainsti
 
 ---
 
+### `SYS // VENTURES`
+
+| Venture | What It Is | Architecture & Capabilities |
+| :--- | :--- | :--- |
+| **[TradeAura Institute](https://tradeaurainstitute.com/)** | **Flagship Trading-Education Institute & Ops Platform** — Live classroom & cohort programs, admissions, and the *House of Hunters* alumni community (`/about/hoh`). | `Next.js 14` · 37-table PostgreSQL CRM (lead-funnel UTM/fbclid webhooks, Google Sheets sync, Meta WhatsApp Cloud API, EMI & `pdfkit` receipts, 3-role RBAC) · 8-station 3D WebGL `/experience` (Three.js/R3F/GSAP) · Client-side WebGPU/PP-OCRv6 Scan Studio · 6-agent MCP SEO/GEO/CRO pipeline |
+| **[TAURA (`taura.fyi`)](https://taura.fyi/)** | **24/7 Bilingual AI Market Learning & Quant Practice Suite** — *"Learn Markets. Practice Risk-Free."* Self-serve `en`/`hinglish` AI companion and simulator (strictly educational, zero stock tips). | `Next.js 15` `Neon Postgres` `Vercel AI SDK` · Quota-aware multi-provider fallback (Groq, Gemini, OpenRouter, Ollama) · Multi-layer SEBI/FEMA compliance fence ("Tip Shield" & Batch Pace) · 39-week syllabus (Indian Markets, Forex, Crypto, NISM/NCFM) · Chart Replay (anti-look-ahead risk gates), Chart Dojo, SM-2 Flashcards, Trade Journal & public Quant/IPO Labs |
+
+---
+
 ### `SYS // PRODUCTION_SYSTEMS`
 
 | System | Role & Architecture | Stack |
 | :--- | :--- | :--- |
-| **[taura.fyi](https://taura.fyi/)** & **[TradeAura Institute](https://tradeaurainstitute.com/)** | Bilingual (`en`/`hinglish`) AI trading tutor with quota-aware multi-provider fallback (Groq, Gemini, OpenRouter, Ollama), multi-layer SEBI/FEMA compliance fence, Quant Labs, 37-table CRM, 3D WebGL `/experience`, and 6-agent MCP SEO/GEO/CRO pipeline | `Next.js 15` `TypeScript` `Neon Postgres` `Vercel AI SDK` `Three.js` `MCP` |
 | **[Edge Document OCR & PII Studio](https://amanprasadoo7.github.io/blog/)** | Client-side Web Worker OCR workbench with 4-corner perspective warp, scan filters, custom JSON extraction, and local Aadhaar/PAN/card redaction | `PP-OCRv6` `ONNX Runtime Web` `OpenCV.js` `PDF.js` `pdf-lib` |
 | **[Illizeo & IllizeoAgent](https://illizeo.com/en/home/)** | Multi-tenant HRMS + deny-by-default document-level RBAC RAG platform (2,500 docs → 38K chunks, BGE-M3 dense+sparse, RRF, crossencoder reranking, LangGraph multi-hop agent) | `Python` `FastAPI` `LangGraph` `Qdrant` `PostgreSQL` `Redis` `S3` |
 | **[NeleAI](https://www.nele.ai/en)** & **Speech-to-Speech AI** | Real-time WebSocket conversational insurance assistant with hybrid retrieval (dense + BM25), RAGAS evals, tool-calling, Whisper STT & Edge TTS | `FastAPI` `WebSockets` `RAGAS` `Whisper` `Edge TTS` |
