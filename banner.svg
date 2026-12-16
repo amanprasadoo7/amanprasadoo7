@@ -1,0 +1,64 @@
+<svg width="960" height="240" viewBox="0 0 960 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#27272a" stroke-width="0.75" stroke-opacity="0.55"/>
+    </pattern>
+    <radialGradient id="cyanGlow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#0891b2" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="960" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#27272a" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Obsidian Card -->
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="#09090b"/>
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="238" rx="16" fill="url(#cyanGlow)"/>
+  <rect x="1" y="1" width="958" height="238" rx="16" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Top Eyebrow Bar -->
+  <text x="44" y="46" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2">SYS // AI_SOLUTIONS</text>
+
+  <!-- Status Pill -->
+  <rect x="772" y="28" width="144" height="26" rx="13" fill="#052e16" fill-opacity="0.65" stroke="#166534" stroke-width="1"/>
+  <circle cx="790" cy="41" r="4" fill="#22c55e"/>
+  <text x="802" y="45" fill="#86efac" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">PROD READY</text>
+
+  <!-- Main Name & Title -->
+  <text x="44" y="102" fill="#fafafa" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Aman Prasad</text>
+  <text x="44" y="136" fill="#a1a1aa" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Forward-Deployed Backend &amp; AI Solutions Engineer</text>
+  <text x="44" y="162" fill="#71717a" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Co-Founder &amp; Founding Engineer @ TradeAura  ·  Lucknow, India  ·  5+ Years Shipping Production Systems</text>
+
+  <!-- Divider -->
+  <rect x="44" y="180" width="872" height="1" fill="url(#accentLine)" fill-opacity="0.45"/>
+
+  <!-- Bottom Tech Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">
+    <rect x="44" y="194" width="128" height="26" rx="6" fill="#18181b" stroke="#27272a"/>
+    <text x="58" y="211" fill="#e4e4e7">Python · FastAPI</text>
+
+    <rect x="182" y="194" width="146" height="26" rx="6" fill="#18181b" stroke="#27272a"/>
+    <text x="196" y="211" fill="#e4e4e7">TypeScript · Next.js</text>
+
+    <rect x="338" y="194" width="152" height="26" rx="6" fill="#18181b" stroke="#27272a"/>
+    <text x="352" y="211" fill="#22d3ee">LangGraph · MCP · RAG</text>
+
+    <rect x="500" y="194" width="154" height="26" rx="6" fill="#18181b" stroke="#27272a"/>
+    <text x="514" y="211" fill="#e4e4e7">Qdrant · Neon · Redis</text>
+
+    <rect x="664" y="194" width="146" height="26" rx="6" fill="#18181b" stroke="#27272a"/>
+    <text x="678" y="211" fill="#e4e4e7">WebGPU · PP-OCRv6</text>
+
+    <rect x="820" y="194" width="96" height="26" rx="6" fill="#18181b" stroke="#27272a"/>
+    <text x="833" y="211" fill="#e4e4e7">RBAC · PII</text>
+  </g>
+</svg>
